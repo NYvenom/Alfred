@@ -2,6 +2,7 @@ import "./Sidebar.css";
 import { useContext, useEffect } from "react";
 import { MyContext } from "./MyContext";
 import {v1 as uuidv1} from "uuid";
+import AlfredLogo from "./assets/Alfred.png";
 
 function Sidebar() {
     const { allThreads, setAllThreads, currentThreadId, setNewChat, setPrompt, setReply, setCurrentThreadId, setPreviousChats } = useContext(MyContext);
@@ -65,7 +66,7 @@ function Sidebar() {
     return (
         <section className="sidebar">
             <button onClick={createNewChat}>
-                <img className="logo" src="src/assets/Alfred.png" alt="Alfred logo"></img>
+                <img className="logo" src={AlfredLogo} alt="Alfred logo"></img>
                 <span><i className="fa-solid fa-pen-to-square"></i></span>
             </button>
             
